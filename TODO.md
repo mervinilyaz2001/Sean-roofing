@@ -55,11 +55,15 @@ without any setup. To have enquiries arrive by email instead:
 
 ## 3. Photos
 
-See `images/README.md` for the list of file names and what each photo should show.
-Drop a file in with the right name and it replaces the placeholder automatically.
-Real photos of Sean's own jobs are worth far more than stock photos here.
-Once there are real before/after photos, fill in the captions under each slider
-(search `[Where it was, and what was done]`).
+Every image on the site is currently an illustration made for the concept, so there are no
+blanks. Swap in Sean's own photos as he sends them: see `images/README.md` for the file
+names and what each photo should show. Same file name = it replaces the illustration.
+Real photos of Sean's own jobs are worth far more than illustrations or stock photos.
+Once there are real before/after pairs, change the "Before & after" eyebrow back to
+"Recent work" and say where each job was in the captions under the sliders.
+
+Also still hidden until confirmed (they reappear automatically once filled in `CONFIG`):
+the email row in Contact, and the years-trading line in the FAQ "Who is Sean?".
 
 ## 4. Launch checklist
 

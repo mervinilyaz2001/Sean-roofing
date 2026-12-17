@@ -1,7 +1,12 @@
 # Photos
 
-Drop a photo in this folder with the file name below and it appears on the site in place of
-the striped placeholder. No code changes needed. If a file isn't here, the placeholder stays.
+**For now, every file here is an illustration made for the concept** (drawn in the site's
+colours, no licences or credits needed). Replace them with Sean's own photos as he sends them:
+save the photo over the illustration with the same file name and it appears on the site.
+No code changes needed. If a file is missing, a striped placeholder shows instead.
+
+When you swap in a real photo, update its `data-alt` text in `index.html` (they currently
+start "Illustration of…").
 
 Use Sean's own photos from real jobs wherever possible. JPG, roughly 1600px on the long side,
 under 400 KB each (squoosh.app does this well). Landscape unless it says otherwise.
