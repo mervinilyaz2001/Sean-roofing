@@ -714,14 +714,16 @@
   </section>
 
   <!-- ============ 13. RECENT WORK ============ -->
+  <!-- TODO: these are Unsplash stock photos for the concept. Swap in Sean's own before and after pairs (same spot, same zoom),
+       then change the eyebrow back to "Recent work" and say where each job was in the captions. See images/README.md -->
   <section class="gallery section" id="our-work" aria-labelledby="galleryHeading">
     <div class="container">
       <div class="section-head split">
         <div>
-          <p class="eyebrow" data-reveal>Recent work</p>
-          <h2 class="section-title" id="galleryHeading" data-reveal>Same house. <em>Drag to see the difference.</em></h2>
+          <p class="eyebrow" data-reveal>Before &amp; after</p>
+          <h2 class="section-title" id="galleryHeading" data-reveal>Drag to see <em>the difference.</em></h2>
         </div>
-        <p class="section-lead" data-reveal>Before and after, from the same spot. Drag the handle, or use the arrow keys.</p>
+        <p class="section-lead" data-reveal>A clean, cared-for house next to one that's been left. Drag the handle, or use the arrow keys.</p>
       </div>
 
       <div class="ba-grid">
@@ -740,7 +742,7 @@
             <span class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg class="i"><use href="#i-swap"/></svg></span></span>
             <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Drag to compare before and after: roof cleaning">
           </div>
-          <figcaption><strong>Roof clean.</strong> <span class="todo">[Where it was, and what was done]</span></figcaption>
+          <figcaption><strong>Roof cleaning.</strong> Moss and growth cleared off, so the roof dries out after rain.</figcaption>
         </figure>
 
         <figure class="ba-fig" data-reveal="scale">
@@ -758,7 +760,7 @@
             <span class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg class="i"><use href="#i-swap"/></svg></span></span>
             <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Drag to compare before and after: driveway power washing">
           </div>
-          <figcaption><strong>Driveway.</strong> <span class="todo">[Where it was, and what was done]</span></figcaption>
+          <figcaption><strong>Driveways and patios.</strong> Washed back to their own colour, and safe underfoot again.</figcaption>
         </figure>
 
         <figure class="ba-fig" data-reveal="scale">
@@ -776,7 +778,7 @@
             <span class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg class="i"><use href="#i-swap"/></svg></span></span>
             <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Drag to compare before and after: walls">
           </div>
-          <figcaption><strong>House walls.</strong> <span class="todo">[Where it was, and what was done]</span></figcaption>
+          <figcaption><strong>Walls and paintwork.</strong> Green streaks washed off, then a fresh coat in a dry spell.</figcaption>
         </figure>
       </div>
 
@@ -889,7 +891,7 @@
         </div>
         <div class="faq-item" data-reveal>
           <h3><button class="faq-q" aria-expanded="false">Who is Sean?<span class="faq-icon" aria-hidden="true"></span></button></h3>
-          <div class="faq-a"><div><p>Sean's Home Health Services is run by <span data-config="ownerName">Sean</span> from Castlebar, with <span class="todo" data-config="yearsTrading">[YEARS]</span> years doing roofs, gutters and outside work around Mayo.<!-- TODO: add a line about Sean once confirmed --></p></div></div>
+          <div class="faq-a"><div><p>Sean's Home Health Services is run by <span data-config="ownerName">Sean</span> from Castlebar<span data-needs="yearsTrading">, who has been at it for <span class="todo" data-config="yearsTrading">[YEARS]</span> years</span>. He looks after roofs, gutters, walls and driveways around Mayo, and when you ring, it's Sean you talk to.<!-- TODO: add a line about Sean once confirmed --></p></div></div>
         </div>
       </div>
     </div>
@@ -930,7 +932,7 @@
               <span><small>WhatsApp</small><b>Send a message or a photo</b></span>
             </a>
           </li>
-          <li data-reveal>
+          <li data-reveal data-needs="email">
             <a href="#contact" data-config-href="email" class="cd">
               <span class="cd-icon"><svg class="i"><use href="#i-mail"/></svg></span>
               <span><small>Email</small><b class="todo" data-config="email">[EMAIL]</b></span>

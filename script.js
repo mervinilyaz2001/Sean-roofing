@@ -88,6 +88,12 @@ const CONFIG = {
     }
   });
 
+  // Anything marked data-needs="key" stays hidden until that CONFIG value is filled in,
+  // so visitors never see a blank like [EMAIL].
+  $$("[data-needs]").forEach((el) => {
+    el.hidden = isPlaceholder(CONFIG[el.dataset.needs]);
+  });
+
   $("#year").textContent = new Date().getFullYear();
 
   /* ============ SCROLL LOCK (pop-ups and menu) ============ */
