@@ -73,4 +73,5 @@ the email row in Contact, and the years-trading line in the FAQ "Who is Sean?".
 - [ ] Add `email`, `openingHoursSpecification` and the street address to the JSON-LD once confirmed.
 - [ ] Web3Forms key added and a test enquiry received.
 - [ ] Link the website from Sean's Google Business Profile.
-- [ ] Check on a phone: Call, WhatsApp and the form all work.
+- [ ] Check on a phone: Call, WhatsApp, the form and the Google reviews links all work.
+- [ ] After changing `script.js` or `styles.css`, bump the `?v=` number where `index.html` loads them, so phones don't keep the old copy.
