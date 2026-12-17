@@ -22,7 +22,7 @@ const CONFIG = {
   // Google rating, as shown on his profile (checked December 2026). Update as reviews come in.
   googleRating: "5.0",
   googleReviewCount: "7",
-  googleReviewsUrl: "https://maps.app.goo.gl/Pp6KhjPfPVvenGca8",   // Sean's listing, from the Maps app's Share button
+  googleReviewsUrl: "https://share.google/Z1c0tUWCi3kUiHZQe",   // Sean's Google profile (reviews). Map link: https://maps.app.goo.gl/Pp6KhjPfPVvenGca8
 
   // Areas covered, used by the "Do you cover my area?" checker.
   // TODO: a starting list around Castlebar. Confirm with Sean how far he travels and edit freely.
